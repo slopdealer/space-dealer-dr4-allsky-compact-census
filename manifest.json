@@ -5,33 +5,33 @@
   "files": [
     {
       "path": "data/as028_allsky_astrospectro_dark_sample.csv",
-      "bytes": 1105286,
-      "sha256": "09159441a8876f236c598442f042b061deb73bef21bb7e5c0fb0f0560a7a66ac"
+      "bytes": 1097844,
+      "sha256": "a41fe900c0f05d59a715ed283a341e351de6247bb8fe1c62a97f79b16639f5f0"
     },
     {
       "path": "data/as028_allsky_shortlist_84_vetted.csv",
-      "bytes": 30760,
-      "sha256": "b91ba9d717d8a34096ea2c263b961dd666823c5750c8b6b35099d8d5d9021e6b"
+      "bytes": 30675,
+      "sha256": "0ed78624064847175f1676bcf144932a59a44654e13066899b6cebd45a24fa24"
     },
     {
       "path": "data/as028_extended_candidates.csv",
-      "bytes": 2013,
-      "sha256": "2121c757503b554c160fd87d7f16689a9b043aaa60f218eeb8ed1e94dfe2214c"
+      "bytes": 2009,
+      "sha256": "61a7e113198f9aed8ac1120a90c1ce1ec5dec45fea08f6ec44e0f8ba79857097"
     },
     {
       "path": "data/as028_flaring_star_contamination_audit.csv",
-      "bytes": 3684,
-      "sha256": "714bab5bf3f1ae1837ab1ed1b2609d5b2128b0a2659ffc75a037d09faefc9d14"
+      "bytes": 3651,
+      "sha256": "8910b676042f6a8e72944b49831ae4edcf9624e4270ec58913ca2ea0c962862f"
     },
     {
       "path": "data/as028_gold_12_discoveries.csv",
-      "bytes": 6494,
-      "sha256": "18a2e038220d6b07127691b2346bade13b4b1d9395489f301959d684d7c969c1"
+      "bytes": 6481,
+      "sha256": "2c1077e9e0efc70ad93dc8b2f59856274931511edeede58d4276e6ddccf8e089"
     },
     {
       "path": "data/as028_summary_metrics.json",
-      "bytes": 1646,
-      "sha256": "08ab92ec0f6d81804a4f0da1233f42ca584175a620ee9556599638c0e1b06668"
+      "bytes": 1596,
+      "sha256": "f5819c52e9274e6a9a433089a8e4297f23a23fd97f65116ed7ee32e8117c81c9"
     },
     {
       "path": "figures/cutouts/cut_1943903027104881792.jpg",
@@ -110,13 +110,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9081,
-      "sha256": "e0531cf7287c3eaec8e76c06ef8df691473c75860625e2dd6d043191708bbe5f"
+      "bytes": 21654,
+      "sha256": "aa7e3361bedf90494a030e0e8c321085c105c646316374d2a1f3ee9386caf5e5"
     },
     {
       "path": "verify_as028.py",
-      "bytes": 9963,
-      "sha256": "b4922f2b4fe8085b46ba57463fdcc7a115585fefc1243ac05c2c696592250b16"
+      "bytes": 9769,
+      "sha256": "701a86a0fe5c322a7858dab5a0e0e1992f1256ff19bcb5def37ab3671f2cdcc1"
     }
   ]
 }
