@@ -1,0 +1,29 @@
+{
+  "title": "All-Sky Gaia DR4 Dark Compact-Remnant Census: eROSITA X-Ray Mass-Gap Candidates, Live TESS Inner-Triple Resolution, and Sub-Arcsecond Flaring-Star Contamination (AS-028)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-028 (Slop Dealer Research Institute, Perth, WA, Australia). Earlier Gaia DR4 anomaly searches sampled slices of the sky. Here we scan 100% of the 1.8-billion-star Gaia DR4 catalog to ask a direct physical question: outside Gaia's official black-hole table (bhtwobodyorbit), what are the cleanest dark compact-companion binaries, hidden hierarchical triples, and extreme super-flaring stars left across the entire sky, and what happens when we check every bright survivor directly against live NASA TESS light curves and eROSITA X-ray maps? The answers are crisp, surprising, and immediately testable with 1-2 m telescopes: - Seven quiet, dark compact-companion candidates (M2 = 1.80 to 2.52 Msun): Our standout discovery is DR4 6139174404059763328 (G = 12.56, high above the Galactic plane at b = +21.2 deg), an unstudied red giant on a 103.8-day orbit around an invisible 2.43 Msun lower mass-gap companion (a0/a1 = 0.97, meaning the companion contributes essentially zero optical light) paired with a coincident eROSITA eRASS1 soft X-ray detection (1eRASS J130635.8-413733 at 3.9\") and smooth 4.58-day spot modulation with zero eclipses in live TESS photometry. Six additional isolated dark binaries (DR4 201407474825030912 at M2 = 2.52 Msun, DR4 6021669222751347456 at M2 = 2.28 Msun, circular 130 sigma orbit DR4 4516454846766727424 at exact unity darkness a0/a1 = 1.00, DR4 5249726023273495936, bright G = 11.11 subgiant DR4 873487878608488832 flat at 1,320 ppm in TESS, and solo high-latitude AMF = 2.16 Msun orbit DR4 5210159994249255936). Full interactive paper and figures: https://slopdealer.com/research/papers/as-028/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "TESS",
+    "compact objects",
+    "mass-gap binaries",
+    "stellar flares"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-028/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
