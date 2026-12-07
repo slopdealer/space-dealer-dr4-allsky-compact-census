@@ -1,0 +1,50 @@
+{
+  "study_id": "AS-028",
+  "title": "All-Sky Gaia DR4 Dark Compact-Remnant Census, Live TESS Triple Resolution, and Sub-Arcsecond vari_flaring_star Contamination",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "date_utc": "2026-12-07",
+  "paid_api_spend_usd": 0.0,
+  "pass1_allsky_counts": {
+    "p1_astrospectro_sb1_compact": 9010,
+    "p1_orbital_high_amf": 186,
+    "p1_shortp_sb1_high_fm": 1057,
+    "p1_extreme_flares_ge6": 340,
+    "p1_hierarchical_triples_sig20": 4000,
+    "total_hydrated_unique": 12543,
+    "bh_two_body_orbit_excluded": 126,
+    "prior_as_studies_excluded": 36,
+    "vetted_shortlist_n": 84
+  },
+  "gpu_scored_unique_stars": 12543,
+  "gpu_scoring_wall_s": 3.77,
+  "vetted_shortlist": {
+    "n_total": 84,
+    "catwise_matches": 73,
+    "allwise_matches": 75,
+    "tmass_matches": 78,
+    "erass1_matches": 9,
+    "vsx_matches": 16,
+    "simbad_matches": 30,
+    "dr3_matches": 74,
+    "gaia_eb_caught_in_sb1": 5
+  },
+  "gold_12_breakdown": {
+    "total": 12,
+    "dark_compact_binaries": 7,
+    "tess_resolved_triples": 2,
+    "super_flaring_triples": 3,
+    "erass1_xray_gold": 3,
+    "live_tess_qlp_or_spoc_verified": 10,
+    "overlap_with_bh_two_body_orbit": 0,
+    "overlap_with_as020_as025_as026_as027": 0,
+    "overlap_with_vsx": 0
+  },
+  "flaring_star_contamination_audit": {
+    "n_audited_clean_allsky_ge6_flares": 32,
+    "subarcsec_visual_pair_trap_n": 23,
+    "subarcsec_visual_pair_trap_pct": 71.9,
+    "known_vsx_variable_n": 4,
+    "crowded_10arcsec_n": 2,
+    "isolated_non_vsx_survivor_n": 3
+  }
+}
