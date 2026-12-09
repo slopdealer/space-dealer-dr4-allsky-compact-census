@@ -3,6 +3,8 @@
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** `AS-028` | **Paper:** https://slopdealer.com/research/papers/as-028/ | **Published:** 2026-12-07
 
+> **Correction notice (9 December 2026).** Prior designations are credited for 2 catalogued objects; 2 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -110,3 +112,17 @@ python verify_as028.py
 - **Gaia DR4, DR3, and Binary Surveys:** ESA Gaia Collaboration (2026, DR4 release including `nss_two_body_orbit`, `nss_masses`, `nss_multiple_orbits`, `nss_acceleration_astro`, `vari_flaring_star`, `vari_eclipsing_binary`, `vari_rad_vel_statistics`, and `bh_two_body_orbit`; 2023, DR3 release); Halbwachs et al. (2023, *A&A*); El-Badry et al. (2023, *MNRAS*).
 - **External Time-Domain, X-Ray & Imaging Archives:** Ricker et al. (2015, *JATIS*, NASA `TESS`); Huang et al. (2020, `MIT QLP` via MAST); Caldwell et al. (2020, `TESS-SPOC` HLSP via MAST); Merloni et al. (2024, *A&A*, `eROSITA eRASS1` via NASA HEASARC); Bellm et al. (2019, *PASP*, `ZTF DR23` via IRSA); Marocco et al. (2021, `CatWISE2020`); Wright et al. (2010, `AllWISE`); Skrutskie et al. (2006, `2MASS`); Dey et al. (2019, `LS-DR10`); Chambers et al. (2016, `Pan-STARRS DR1`); `DSS2`; Watson et al. (2006, `AAVSO VSX`); Wenger et al. (2000, Harvard CfA `SIMBAD`); prior catalog designations credited (`UCAC3 97-134324`, `UCAC4 132-025710`, `TYC 1922-322-1`, `UCAC4 487-034582`, `UCAC4 537-073837`, `TYC 2394-269-1`).
 - **Space Dealer Register Cross-References:** Register entry `AS-028` (Space Dealer Astronomy Programme, Slop Dealer Research Institute); related studies `AS-020`, `AS-023`, `AS-025`, `AS-026`, and `AS-027` (all previously published source IDs strictly excluded).
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 2 objects with a specific SIMBAD type or at least five references: **2** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. 2 objects presented in this study were also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `5249726023273495936` | Dark-Compact DR4 495936 | UCAC4 132-025710 | spectroscopic binary | 1 | Status unchanged. |
+| `3153458619010255360` | TESS-Triple DR4 255360 | UCAC4 487-034582 | spectroscopic binary | 1 | Status unchanged. |
+
+Objects also reported in an earlier study of this programme:
+
+- `6684394393180455424`: first reported in AS-021 (https://slopdealer.com/research/papers/as-021/).
+- `873487878608488832`: first reported in AS-021 (https://slopdealer.com/research/papers/as-021/).
