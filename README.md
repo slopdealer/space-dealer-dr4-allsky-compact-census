@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** Prior designations are credited for 2 catalogued objects; 2 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -128,3 +130,15 @@ Objects also reported in an earlier study of this programme:
 
 - `6684394393180455424`: first reported in AS-021 (https://slopdealer.com/research/papers/as-021/).
 - `873487878608488832`: first reported in AS-021 (https://slopdealer.com/research/papers/as-021/).
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 5 objects of this study are affected: **1** is now listed as an independent recovery of an object in a published catalogue; for **4** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `5249726023273495936` | Dark-Compact DR4 495936 | **Known Object (Independent Recovery)** (was Gold Discovery) | Known as a Gaia DR3 spectroscopic binary (Gaia Collaboration, Arenou et al. 2023); the massive companion is reported here. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 2.11 (+1.39, -0.84) solar masses from the Gaia DR3 velocity scatter. |
+| `1943903027104881792` | Super-Flarer DR4 881792 | Unchanged: Gold Discovery | Listed as an ATLAS variable (Heinze et al. 2018); the orbit falls below the published parallax reliability cut (S/N 14.8 against 32.1 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 14.8 against 32.1 needed), so it is a lower-confidence orbit. |
+| `5210159994249255936` | Dark-Compact DR4 255936 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 15.1 against 30.4 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 15.1 against 30.4 needed), so it is a lower-confidence orbit. |
+| `6139174404059763328` | DR4 6139174404059763328 | Unchanged: Under Review (Failed Standard Check) | A comoving Gaia star lies 5.2 arcsec away and a 4.6-day spot period is too fast for a single giant, so an active inner pair of normal stars is the likelier companion; the orbit also fails the published parallax reliability cut. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 2.14 (+1.24, -0.78) solar masses from the Gaia DR3 velocity scatter. |
+| `873487878608488832` | Dark-Compact DR4 488832 | Unchanged: Gold Discovery | First reported in AS-021. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
