@@ -1,7 +1,7 @@
 {
   "title": "All-Sky Gaia DR4 Census of Massive-Companion Binary Candidates, TESS-Resolved Eclipsing Inner Triples, and Close-Pair Contamination of Gaia Flare Stars (AS-028)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-028 (Slop Dealer Research Institute, Perth, WA, Australia). Earlier Gaia DR4 anomaly searches sampled slices of the sky. Here we scan 100% of the 1.8-billion-star Gaia DR4 archive across five astrophysical frontiers (compact AstroSpectroSB1 orbits, high-mass astrometric Orbital binaries, short-period high-mass-function SB1 binaries, extreme photometric super-flarers, and high-significance hierarchical triples) to ask a direct physical question: outside Gaia's official black-hole table (gaiadr4.bhtwobodyorbit), what are the cleanest dark compact-companion binaries, hidden hierarchical triples, and extreme super-flaring stars left across the entire sky, and what happens when we inspect every bright survivor directly in live NASA TESS light curves and eROSITA eRASS1 soft X-ray maps? The census yields 12 visually verified, non-VSX all-sky discoveries (strictly zero overlap with bhtwobodyorbit, AS-020, or AS-025 through AS-027; 10/12 verified in live TESS photometry; 3/12 detected within 3.9\" in eROSITA eRASS1 X-rays) alongside an important empirical warning for Gaia DR4 flare surveys: - Seven TESS-quiet and high-latitude dark compact-companion candidates (M2 = 1.80-2.52 Msun, a0/a1 = 0.89-1.08): Led by DR4 6139174404059763328 (G = 12.56, high above the Galactic plane at b = +21.2 deg), an unstudied red giant on a 103.8-day orbit around an invisible 2.43 Msun lower mass-gap companion (a0/a1 = 0.97) with a coincident eROSITA eRASS1 soft X-ray detection (1eRASS J130635.8-413733 at 3.9\") and smooth 4.58-day spot modulation with. Full paper: https://slopdealer.com/research/papers/as-028/",
+  "description": "A five-frontier scan of the full Gaia DR4 archive (12,543 stars), checked against TESS light curves, eROSITA X-rays, ZTF and optical imaging, presents 12 non-VSX objects: seven binaries with companions of about 1.8 to 2.5 solar masses for assumed primary masses, two binaries in which TESS reveals an eclipsing inner pair, and three flaring stars. Flat TESS light curves and photocentre ratios cannot separate a dark remnant from a faint inner pair of stars, the lead object has a comoving neighbour and a 4.6-day spot period that point to an active hierarchical triple, and two of the twelve were first reported in AS-021. Among 32 extreme Gaia flare stars, 21 have a neighbour within 0.9 arcsec and 23 within 2 arcsec, so close pairs likely cause many Gaia flare detections. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-028/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -25,5 +25,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
