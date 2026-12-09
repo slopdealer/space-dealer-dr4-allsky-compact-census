@@ -110,8 +110,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 27251,
-      "sha256": "e547f591dc78e4764bbf32648a7c486d1a163c548d9e8920f8d65e7790459020"
+      "bytes": 27249,
+      "sha256": "c5358376d95b79c6f9f439188a5fe4d5eeb694ee00e5bcd22fdcdc80e3af17b5"
     },
     {
       "path": "verify_as028.py",
