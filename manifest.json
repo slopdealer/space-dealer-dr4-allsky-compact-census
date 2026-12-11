@@ -1,7 +1,7 @@
 {
   "study_id": "AS-028",
   "generated_utc": "2026-12-07T10:15:00Z",
-  "file_count": 23,
+  "file_count": 24,
   "files": [
     {
       "path": "data/as028_allsky_astrospectro_dark_sample.csv",
@@ -117,6 +117,11 @@
       "path": "verify_as028.py",
       "bytes": 9769,
       "sha256": "701a86a0fe5c322a7858dab5a0e0e1992f1256ff19bcb5def37ab3671f2cdcc1"
+    },
+    {
+      "path": "data/catalogue_audit_20261211.csv",
+      "bytes": 412,
+      "sha256": "f5a02097ff6b03a587ca0105b0ef2ff2dde4c292431ab4e692d629042de44677"
     }
   ]
 }
