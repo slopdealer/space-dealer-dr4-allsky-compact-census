@@ -1,0 +1,2 @@
+gaia_dr4_source_id,name_in_study,status_before,status_now,note
+3153458619010255360,TESS-Triple DR4 255360,Gold Discovery,Gold Discovery,"Gaia DR3 listed this star as a single-lined spectroscopic binary with a period of 9.59 days, not 76.9 days. The 39 Gaia DR4 epoch radial velocities fit a 76.87 day orbit far better than a 9.59 day orbit (chi-square 125 against 2,164), so the DR3 period appears to be wrong."

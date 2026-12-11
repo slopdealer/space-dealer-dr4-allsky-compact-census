@@ -9,6 +9,8 @@
 
 > **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Abstract
 
 
@@ -141,4 +143,15 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `1943903027104881792` | Super-Flarer DR4 881792 | Unchanged: Gold Discovery | Listed as an ATLAS variable (Heinze et al. 2018); the orbit falls below the published parallax reliability cut (S/N 14.8 against 32.1 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 14.8 against 32.1 needed), so it is a lower-confidence orbit. |
 | `5210159994249255936` | Dark-Compact DR4 255936 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 15.1 against 30.4 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 15.1 against 30.4 needed), so it is a lower-confidence orbit. |
 | `6139174404059763328` | DR4 6139174404059763328 | Unchanged: Under Review (Failed Standard Check) | A comoving Gaia star lies 5.2 arcsec away and a 4.6-day spot period is too fast for a single giant, so an active inner pair of normal stars is the likelier companion; the orbit also fails the published parallax reliability cut. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 2.14 (+1.24, -0.78) solar masses from the Gaia DR3 velocity scatter. |
-| `873487878608488832` | Dark-Compact DR4 488832 | Unchanged: Gold Discovery | First reported in AS-021. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `873487878608488832` | Dark-Compact DR4 488832 | Unchanged: Gold Discovery | First reported in AS-021. This position is in the Kostov et al. (2025, ApJS 279, 50) list of TESS targets selected by machine learning for possible eclipses; that list is not a catalogue of confirmed eclipsing binaries (corrected 11 December 2026). |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `3153458619010255360` | TESS-Triple DR4 255360 | Gold Discovery | Gaia DR3 listed this star as a single-lined spectroscopic binary with a period of 9.59 days, not 76.9 days. The 39 Gaia DR4 epoch radial velocities fit a 76.87 day orbit far better than a 9.59 day orbit (chi-square 125 against 2,164), so the DR3 period appears to be wrong. |
+
