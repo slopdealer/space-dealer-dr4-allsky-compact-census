@@ -30,8 +30,8 @@
     },
     {
       "path": "data/as028_summary_metrics.json",
-      "bytes": 1596,
-      "sha256": "f5819c52e9274e6a9a433089a8e4297f23a23fd97f65116ed7ee32e8117c81c9"
+      "bytes": 1582,
+      "sha256": "7089a9388a8df794c489939228d5644674e182047009fe79fb55ef4a7ef1ed00"
     },
     {
       "path": "figures/cutouts/cut_1943903027104881792.jpg",
@@ -110,8 +110,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 28691,
-      "sha256": "1bfe2fea02302f578686e19df14148727b5be2e6a4e8033010b44914a0a27a18"
+      "bytes": 28677,
+      "sha256": "647810054d6b9754091599c46626159ab5f53967352dfee6b3f21bdd2e029aa3"
     },
     {
       "path": "verify_as028.py",
